@@ -1,0 +1,293 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A000001 /* 川韵双宝App.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000001 /* 川韵双宝App.swift */; };
+		A000002 /* ShowcaseContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000002 /* ShowcaseContent.swift */; };
+		A000003 /* NearbyShowcasePeer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000003 /* NearbyShowcasePeer.swift */; };
+		A000004 /* VisionHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000004 /* VisionHomeView.swift */; };
+		A000005 /* ShowcaseImmersiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000005 /* ShowcaseImmersiveView.swift */; };
+		A000006 /* CompanionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000006 /* CompanionView.swift */; };
+		A000007 /* CompanionARView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000007 /* CompanionARView.swift */; };
+		A000008 /* 1.usdz in Resources */ = {isa = PBXBuildFile; fileRef = B000008 /* 1.usdz */; };
+		A000009 /* 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = B000009 /* 2.usdz */; };
+		A000010 /* GroundPlacementController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000012 /* GroundPlacementController.swift */; };
+		A000011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B000013 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B000001 /* 川韵双宝App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "川韵双宝App.swift"; sourceTree = "<group>"; };
+		B000002 /* ShowcaseContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowcaseContent.swift; sourceTree = "<group>"; };
+		B000003 /* NearbyShowcasePeer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyShowcasePeer.swift; sourceTree = "<group>"; };
+		B000004 /* VisionHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionHomeView.swift; sourceTree = "<group>"; };
+		B000005 /* ShowcaseImmersiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowcaseImmersiveView.swift; sourceTree = "<group>"; };
+		B000006 /* CompanionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionView.swift; sourceTree = "<group>"; };
+		B000007 /* CompanionARView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionARView.swift; sourceTree = "<group>"; };
+		B000008 /* 1.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = 1.usdz; sourceTree = "<group>"; };
+		B000009 /* 2.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = 2.usdz; sourceTree = "<group>"; };
+		B000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B000011 /* 川韵双宝.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "川韵双宝.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B000012 /* GroundPlacementController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroundPlacementController.swift; sourceTree = "<group>"; };
+		B000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D000001 = {
+			isa = PBXGroup;
+			children = (
+				D000002 /* 川韵双宝 */,
+				D000007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D000002 /* 川韵双宝 */ = {
+			isa = PBXGroup;
+			children = (
+				B000001 /* 川韵双宝App.swift */,
+				D000003 /* Shared */,
+				D000004 /* Vision */,
+				D000005 /* iPhone */,
+				D000006 /* Resources */,
+				B000013 /* Assets.xcassets */,
+				B000010 /* Info.plist */,
+			);
+			path = "川韵双宝";
+			sourceTree = "<group>";
+		};
+		D000003 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B000002 /* ShowcaseContent.swift */,
+				B000003 /* NearbyShowcasePeer.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		D000004 /* Vision */ = {
+			isa = PBXGroup;
+			children = (
+				B000004 /* VisionHomeView.swift */,
+				B000005 /* ShowcaseImmersiveView.swift */,
+				B000012 /* GroundPlacementController.swift */,
+			);
+			path = Vision;
+			sourceTree = "<group>";
+		};
+		D000005 /* iPhone */ = {
+			isa = PBXGroup;
+			children = (
+				B000006 /* CompanionView.swift */,
+				B000007 /* CompanionARView.swift */,
+			);
+			path = iPhone;
+			sourceTree = "<group>";
+		};
+		D000006 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B000008 /* 1.usdz */,
+				B000009 /* 2.usdz */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D000007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B000011 /* 川韵双宝.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E000001 /* 川韵双宝 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F000002 /* Build configuration list for PBXNativeTarget "川韵双宝" */;
+			buildPhases = (
+				C000002 /* Sources */,
+				C000001 /* Frameworks */,
+				C000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "川韵双宝";
+			productName = "川韵双宝";
+			productReference = B000011 /* 川韵双宝.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					E000001 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = F000001 /* Build configuration list for PBXProject "川韵双宝" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = D000001;
+			productRefGroup = D000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E000001 /* 川韵双宝 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A000008 /* 1.usdz in Resources */,
+				A000009 /* 2.usdz in Resources */,
+				A000011 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A000001 /* 川韵双宝App.swift in Sources */,
+				A000002 /* ShowcaseContent.swift in Sources */,
+				A000003 /* NearbyShowcasePeer.swift in Sources */,
+				A000004 /* VisionHomeView.swift in Sources */,
+				A000005 /* ShowcaseImmersiveView.swift in Sources */,
+				A000006 /* CompanionView.swift in Sources */,
+				A000007 /* CompanionARView.swift in Sources */,
+				A000010 /* GroundPlacementController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		G000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		G000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		G000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C554753V8P;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "川韵双宝/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xrspace.ChuanYunShuangBao;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,7";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Debug;
+		};
+		G000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C554753V8P;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "川韵双宝/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xrspace.ChuanYunShuangBao;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,7";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F000001 /* Build configuration list for PBXProject "川韵双宝" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G000001 /* Debug */,
+				G000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F000002 /* Build configuration list for PBXNativeTarget "川韵双宝" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G000003 /* Debug */,
+				G000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E000002 /* Project object */;
+}

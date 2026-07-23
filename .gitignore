@@ -1,0 +1,9 @@
+视频/
+*.mp4
+__MACOSX/
+.DS_Store
+._*
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
